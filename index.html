@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack — 3D Creator</title>
+
+  <!-- Google Font: Kanit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="site-wrapper">
+
+    <!-- ============================================================
+         1. HERO SECTION
+    ============================================================ -->
+    <section class="hero d-flex flex-column" id="top">
+
+      <!-- Navigation -->
+      <nav class="hero-nav d-flex justify-content-center align-items-center flex-wrap">
+        <a href="#about" class="nav-link-custom">About</a>
+        <a href="#services" class="nav-link-custom">Price</a>
+        <a href="#projects" class="nav-link-custom">Projects</a>
+        <a href="#contact" class="nav-link-custom">Contact</a>
+      </nav>
+
+      <!-- Heading -->
+      <div class="hero-heading-wrap flex-grow-1 d-flex align-items-center justify-content-center">
+        <h1 class="hero-heading hero-title">Hi, i'm jack</h1>
+
+        <!-- Portrait (magnetic) -->
+        <img
+          id="magneticPortrait"
+          class="hero-portrait"
+          src="https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png"
+          alt="Portrait of Jack, 3D creator"
+        />
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="hero-bottom d-flex justify-content-between align-items-end" id="contact">
+        <p class="hero-tagline mb-0">a 3d creator driven by crafting striking and unforgettable projects</p>
+        <a href="mailto:hello@jack3d.studio" class="btn-contact">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         2. MARQUEE SECTION
+    ============================================================ -->
+    <section class="marquee-section" id="work-marquee" aria-label="Showreel">
+      <div class="marquee-row" id="marqueeRowRight"></div>
+      <div class="marquee-row mt-3" id="marqueeRowLeft"></div>
+    </section>
+
+    <!-- ============================================================
+         3. ABOUT SECTION
+    ============================================================ -->
+    <section class="about-section position-relative d-flex flex-column align-items-center justify-content-center text-center" id="about">
+
+      <!-- Decorative corner images -->
+      <img class="about-deco deco-moon fade-in" data-delay="100" data-y="-30"
+           src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png"
+           alt="" aria-hidden="true" loading="lazy" />
+      <img class="about-deco deco-object fade-in" data-delay="250" data-x="30"
+           src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png"
+           alt="" aria-hidden="true" loading="lazy" />
+      <img class="about-deco deco-lego fade-in" data-delay="400" data-x="-30"
+           src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/lego_icon-1.703bb594.png"
+           alt="" aria-hidden="true" loading="lazy" />
+      <img class="about-deco deco-group fade-in" data-delay="550" data-y="30"
+           src="https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/Group_134-1.2e04f3ce.png"
+           alt="" aria-hidden="true" loading="lazy" />
+
+      <h2 class="hero-heading section-heading fade-in" data-y="40">About me</h2>
+
+      <p class="about-paragraph" id="aboutParagraph">With more than five years of experience in design, i focus on branding, web design, and user experience, i truly enjoy working with businesses that aim to stand out and present their best image. Let's build something incredible together!</p>
+    </section>
+
+    <!-- ============================================================
+         4. SERVICES SECTION
+    ============================================================ -->
+    <section class="services-section" id="services">
+      <div class="container-xxl">
+        <h2 class="services-heading fade-in" data-y="40">Services</h2>
+
+        <div class="services-list">
+
+          <article class="service-item fade-in" data-y="30" data-delay="0">
+            <div class="row gy-3">
+              <div class="col-md-2"><span class="service-number">01</span></div>
+              <div class="col-md-10">
+                <h3 class="service-title">3D Modeling &amp; Rendering</h3>
+                <p class="service-desc">High-fidelity models, materials, and photoreal renders for products, environments, and characters — built to hold up at any resolution.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-item fade-in" data-y="30" data-delay="100">
+            <div class="row gy-3">
+              <div class="col-md-2"><span class="service-number">02</span></div>
+              <div class="col-md-10">
+                <h3 class="service-title">Motion &amp; Animation</h3>
+                <p class="service-desc">Product loops, brand idents, and cinematic sequences with deliberate timing and camera work that make work feel alive.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-item fade-in" data-y="30" data-delay="200">
+            <div class="row gy-3">
+              <div class="col-md-2"><span class="service-number">03</span></div>
+              <div class="col-md-10">
+                <h3 class="service-title">Branding &amp; Identity</h3>
+                <p class="service-desc">Visual systems that translate a brand's voice into dimensional design — logos, type, and assets that stay consistent everywhere.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-item fade-in" data-y="30" data-delay="300">
+            <div class="row gy-3">
+              <div class="col-md-2"><span class="service-number">04</span></div>
+              <div class="col-md-10">
+                <h3 class="service-title">Web Design</h3>
+                <p class="service-desc">Immersive, performance-minded sites where 3D and interaction support the story instead of slowing it down.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-item fade-in" data-y="30" data-delay="400">
+            <div class="row gy-3">
+              <div class="col-md-2"><span class="service-number">05</span></div>
+              <div class="col-md-10">
+                <h3 class="service-title">Art Direction</h3>
+                <p class="service-desc">End-to-end creative direction for campaigns and launches — concept, look development, and delivery across every channel.</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. PROJECTS SECTION
+    ============================================================ -->
+    <section class="projects-section" id="projects">
+      <div class="container-xxl">
+        <h2 class="hero-heading section-heading text-center fade-in" data-y="40">Project</h2>
+
+        <div class="cards-stack" id="cardsStack">
+
+          <!-- Card 1 -->
+          <article class="project-card" data-index="0">
+            <div class="card-top row align-items-center gy-3">
+              <div class="col-6 col-md-2"><span class="card-number">01</span></div>
+              <div class="col-6 col-md-3"><span class="card-category">Brand / 3D</span></div>
+              <div class="col-8 col-md-4"><h3 class="card-title">Nebula Audio</h3></div>
+              <div class="col-4 col-md-3 text-md-end"><a href="#" class="btn-live">Live Project</a></div>
+            </div>
+            <div class="card-bottom row g-3">
+              <div class="col-md-5 d-flex flex-column gap-3">
+                <img class="card-img card-img-small" src="https://picsum.photos/seed/jack-p1a/800/520" alt="Nebula Audio — render one" loading="lazy" />
+                <img class="card-img card-img-small" src="https://picsum.photos/seed/jack-p1b/800/520" alt="Nebula Audio — render two" loading="lazy" />
+              </div>
+              <div class="col-md-7">
+                <img class="card-img card-img-tall" src="https://picsum.photos/seed/jack-p1c/900/1100" alt="Nebula Audio — hero render" loading="lazy" />
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card" data-index="1">
+            <div class="card-top row align-items-center gy-3">
+              <div class="col-6 col-md-2"><span class="card-number">02</span></div>
+              <div class="col-6 col-md-3"><span class="card-category">Web / Motion</span></div>
+              <div class="col-8 col-md-4"><h3 class="card-title">Orbit Studio</h3></div>
+              <div class="col-4 col-md-3 text-md-end"><a href="#" class="btn-live">Live Project</a></div>
+            </div>
+            <div class="card-bottom row g-3">
+              <div class="col-md-5 d-flex flex-column gap-3">
+                <img class="card-img card-img-small" src="https://picsum.photos/seed/jack-p2a/800/520" alt="Orbit Studio — render one" loading="lazy" />
+                <img class="card-img card-img-small" src="https://picsum.photos/seed/jack-p2b/800/520" alt="Orbit Studio — render two" loading="lazy" />
+              </div>
+              <div class="col-md-7">
+                <img class="card-img card-img-tall" src="https://picsum.photos/seed/jack-p2c/900/1100" alt="Orbit Studio — hero render" loading="lazy" />
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-card" data-index="2">
+            <div class="card-top row align-items-center gy-3">
+              <div class="col-6 col-md-2"><span class="card-number">03</span></div>
+              <div class="col-6 col-md-3"><span class="card-category">Product / CGI</span></div>
+              <div class="col-8 col-md-4"><h3 class="card-title">Lumen Drinks</h3></div>
+              <div class="col-4 col-md-3 text-md-end"><a href="#" class="btn-live">Live Project</a></div>
+            </div>
+            <div class="card-bottom row g-3">
+              <div class="col-md-5 d-flex flex-column gap-3">
+                <img class="card-img card-img-small" src="https://picsum.photos/seed/jack-p3a/800/520" alt="Lumen Drinks — render one" loading="lazy" />
+                <img class="card-img card-img-small" src="https://picsum.photos/seed/jack-p3b/800/520" alt="Lumen Drinks — render two" loading="lazy" />
+              </div>
+              <div class="col-md-7">
+                <img class="card-img card-img-tall" src="https://picsum.photos/seed/jack-p3c/900/1100" alt="Lumen Drinks — hero render" loading="lazy" />
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bootstrap JS bundle (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
